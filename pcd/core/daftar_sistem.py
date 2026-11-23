@@ -13,4 +13,3 @@ _daftar(Operasi("file.exit", "Keluar", lambda a, b, p: a))
 # ---------------------------------------------------------------- About
 _daftar(Operasi("about.info", "Info Tim Developer", lambda a, b, p: a))
 _daftar(Operasi("about.github", "Link Github", lambda a, b, p: a))
-_daftar(Operasi("about.youtube", "Link Youtube", lambda a, b, p: a))

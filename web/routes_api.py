@@ -93,7 +93,6 @@ def info():
         deskripsi=config.APP_DESKRIPSI,
         tim=config.TEAM_MEMBERS,
         github=config.GITHUB_URL,
-        youtube=config.YOUTUBE_URL,
         tutorial=config.TUTORIAL_URL,
         hak_cipta=config.COPYRIGHT,
         batas_unggah=config.BATAS_UNGGAH,

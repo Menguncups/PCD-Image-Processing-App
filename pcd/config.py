@@ -45,7 +45,6 @@ TEAM_MEMBERS = [
     "Yusuf Budiawan Azri",
 ]
 GITHUB_URL = "https://github.com/Menguncups/PCD-Image-Processing-App"
-YOUTUBE_URL = "https://www.youtube.com/@username"
 TUTORIAL_URL = "https://github.com/username/aplikasi-pcd#tutorial"
 
 COPYRIGHT = "© 2026 Mengasah. Hak cipta dilindungi."

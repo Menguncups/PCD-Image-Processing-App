@@ -347,17 +347,8 @@
           "action": "about.info"
         },
         {
-          "label": "Link",
-          "items": [
-            {
-              "label": "Link Github",
-              "action": "about.github"
-            },
-            {
-              "label": "Link Youtube",
-              "action": "about.youtube"
-            }
-          ]
+          "label": "Link Github",
+          "action": "about.github"
         }
       ]
     }

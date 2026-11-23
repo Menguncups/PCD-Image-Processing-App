@@ -161,7 +161,6 @@
     "file.save_as": () => bukaUnduh("a", "save_as"),
     "about.info": () => tampilkanTentang(),
     "about.github": () => window.open(DATA.github, "_blank", "noopener"),
-    "about.youtube": () => window.open(DATA.youtube, "_blank", "noopener"),
   };
 
   function labelAksi(action) {

@@ -47,8 +47,7 @@ MENU: list[dict] = muat_menu()
 
 # Tautan luar yang dibuka di tab baru, bukan dijalankan sebagai operasi
 TAUTAN_LUAR: dict[str, str] = {
-    "about.github": config.GITHUB_URL,
-    "about.youtube": config.YOUTUBE_URL,
+    "about.github": config.GITHUB_URL
 }
 
 
