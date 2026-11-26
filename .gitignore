@@ -1,20 +1,20 @@
-# Berkas yang tidak perlu disimpan
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 .env
 
-# Keadaan sesi pengguna dan kunci rahasia lokal
-instance/sesi/
-instance/kunci_rahasia
+# Apps Instance & Sessions
+instance/
+!instance/.gitkeep
 
-# Berkas pengujian
+# Tests & Coverage
 .pytest_cache/
 htmlcov/
 .coverage
 
-# Berkas build dan skrip bantu sekali pakai
-lampiran.zip
-fix_reset.py
-
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
